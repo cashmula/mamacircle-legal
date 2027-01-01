@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personvernerklæring for MamaCircle Mail.">
+<title>Personvernerklæring: MamaCircle Mail</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../legal.css">
+<meta name="theme-color" content="#0b1c24">
+</head>
+<body>
+<a class="skip" href="#text">Gå til teksten</a>
+<header class="site-header" id="site-header"><div class="w">
+<a class="brand" href="https://mamacircle.no/"><img src="../../assets/logo-96.png" alt="" width="36" height="36"><span>MamaCircle Mail</span></a>
+<nav aria-label="Juridiske sider"><a href="../">Personvern</a><a href="../terms/">Vilkår</a><a href="../../mail/" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<div class="sky"><canvas class="town" data-p="0.2" data-seed="18" aria-hidden="true"></canvas><div class="w"><h1>Personvernerklæring</h1><p>Sist oppdatert 13. november 2026</p></div></div>
+<div class="w layout">
+  <nav class="toc" aria-label="Innhold"><details open><summary>På denne siden</summary>
+      <ol>
+        <li><a href="#short">Kort fortalt</a></li>
+        <li><a href="#phone">Det som blir på telefonen din</a></li>
+        <li><a href="#sends">Hva appen sender, og til hvem</a></li>
+        <li><a href="#lookup">Å finne serverinnstillinger</a></li>
+        <li><a href="#background">Varsler og bakgrunnssjekk</a></li>
+        <li><a href="#content">Bilder, lenker og vedlegg</a></li>
+        <li><a href="#dont">Det vi ikke gjør</a></li>
+        <li><a href="#delete">Sletting av opplysningene dine</a></li>
+        <li><a href="#security">Sikkerhet</a></li>
+        <li><a href="#children">Hvem appen er for</a></li>
+        <li><a href="#changes">Endringer i denne erklæringen</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ol>
+  </details></nav>
+
+    <main class="content" id="text">
+      <p class="intro">Denne erklæringen forklarer hvordan MamaCircle Mail, en e-postapp for Android, behandler opplysningene dine. Appen er laget av HAFMULA GROUP OMOSANYA, et enkeltpersonforetak registrert i Norge (organisasjonsnummer 935143918) som driver under navnet Hafmula Group. Du når oss på <a href="mailto:support@mamacircle.no">support@mamacircle.no</a>.</p>
+
+      <section id="short">
+        <h2>Kort fortalt</h2>
+        <p>MamaCircle Mail kobler telefonen din direkte til e-postleverandøren du velger, som Gmail, iCloud eller Webhuset. Vi driver ingen server for appen, og vi mottar aldri e-postadressen din, passordet ditt eller e-posten din. Appen har ingen annonser, ingen analyse og ingen krasjrapportering.</p>
+      </section>
+
+      <section id="phone">
+        <h2>Det som blir på telefonen din</h2>
+        <p><strong>Opplysningene om postkassene dine</strong>: for hver postkasse du legger til, e-postadressen, passordet (eller app-passordet), navnet du velger, og serverinnstillingene. De ligger i Androids krypterte lagring, beskyttet av Android Keystore, og brukes bare til å logge inn hos din egen e-postleverandør.</p>
+        <p><strong>Det appen husker for å sjekke ny e-post</strong>: hvilke meldinger appen allerede har varslet deg om, og når bakgrunnssjekken sist kjørte, slik at du ikke får to varsler om den samme meldingen.</p>
+        <p><strong>Vedlegg du åpner</strong>: appen lagrer en midlertidig kopi i sitt eget hurtiglager, slik at en annen app kan vise det. Android kan tømme dette hurtiglageret når som helst. Et vedlegg du lagrer, havner der du velger.</p>
+        <p>Selve e-posten din blir på serverne til e-postleverandøren din. Appen laster ned meldinger for å vise dem, og beholder ikke sin egen kopi av postkassen din.</p>
+      </section>
+
+      <section id="sends">
+        <h2>Hva appen sender, og til hvem</h2>
+        <p>Appen kobler seg til serverne for innkommende (IMAP) og utgående (SMTP) e-post hos e-postleverandøren du setter opp. Den sender innloggingsopplysningene dine til disse serverne, leser e-posten din fra dem og sender meldingene du skriver, gjennom dem. E-postleverandøren din behandler e-posten din etter sin egen personvernerklæring, og vi har ikke tilgang til den.</p>
+        <p>Utover dette kobler appen seg bare til andre steder for å finne serverinnstillinger (neste del) og for å laste bilder eller åpne lenker når du ber den om det.</p>
+      </section>
+
+      <section id="lookup">
+        <h2>Å finne serverinnstillinger</h2>
+        <p>Adresser hos Gmail, Yahoo, iCloud og mamacircle.no har serverinnstillingene innebygd i appen, så for dem slås ingenting opp. For alle andre adresser slår appen opp innstillingene kort tid etter at du har skrevet adressen, på samme måte som e-postappen Thunderbird gjør:</p>
+        <ul>
+          <li>den spør leverandørens egen innstillingsserver (autoconfig.&lt;domenet ditt&gt;) og sender e-postadressen din,</li>
+          <li>den spør Googles åpne DNS-tjeneste (dns.google.com) hvilke servere som håndterer e-post for domenet ditt, og sender bare domenenavnet,</li>
+          <li>den spør Mozillas åpne database over e-postleverandører (autoconfig.thunderbird.net) og sender bare domenenavnet,</li>
+          <li>den prøver vanlige servernavn for domenet ditt.</li>
+        </ul>
+        <p>Disse oppslagene bruker alltid krypterte forbindelser (HTTPS). Hvis en innstillingsserver ikke kan nås på den måten, hopper appen over den i stedet for å spørre ukryptert, og du skriver inn serverinnstillingene selv. Google og Mozilla behandler det de mottar, etter sine egne personvernerklæringer.</p>
+      </section>
+
+      <section id="background">
+        <h2>Varsler og bakgrunnssjekk</h2>
+        <p>For å si fra om ny e-post mens appen er lukket, holder appen en forbindelse til e-postserveren din åpen i bakgrunnen og viser et lite, fast varsel så lenge den gjør det. Når forbindelsen ikke er i gang, sjekker den i stedet for ny e-post hvert 15. minutt.</p>
+        <p>Et varsel om ny e-post viser avsenderen og emnet. Avhengig av innstillingene på telefonen din kan de vises på låseskjermen.</p>
+      </section>
+
+      <section id="content">
+        <h2>Bilder, lenker og vedlegg</h2>
+        <p><strong>Bilder</strong>: bilder som en melding laster fra internett, er blokkert til du trykker for å laste dem, fordi lasting kan fortelle avsenderen at du har åpnet meldingen, og viser IP-adressen din til serveren de kommer fra.</p>
+        <p><strong>Lenker</strong>: før en lenke åpnes, viser appen deg hvor den egentlig går, og ber deg bekrefte.</p>
+        <p><strong>Skript</strong>: skript i meldinger fjernes og kjøres aldri.</p>
+      </section>
+
+      <section id="dont">
+        <h2>Det vi ikke gjør</h2>
+        <p>Vi viser ikke annonser, bruker ikke annonse-ID-er, kjører ikke analyse, samler ikke inn krasjrapporter, og selger eller deler ikke opplysningene dine. Google kan samle inn krasj- og ytelsesdata om apper på telefonen din hvis du har latt Android dele bruks- og diagnostikkdata med Google. Det er dekket av Googles personvernerklæring.</p>
+      </section>
+
+      <section id="delete">
+        <h2>Sletting av opplysningene dine</h2>
+        <p>Når du fjerner en postkasse i appen («Remove account»), slettes de lagrede opplysningene om den fra telefonen din. Når du avinstallerer appen, slettes alt den har lagret. E-posten din blir hos e-postleverandøren din. Hvis du vil slette den, bruker du leverandørens egne verktøy. Fordi vi aldri mottar opplysningene dine, har vi ingenting om deg å slette, men du er velkommen til å kontakte oss med spørsmål.</p>
+      </section>
+
+      <section id="security">
+        <h2>Sikkerhet</h2>
+        <p>Som standard kobler appen seg til e-postservere med kryptering (SSL/TLS eller STARTTLS), og den nekter å fortsette når en server den skulle nå med STARTTLS, ikke tilbyr kryptering. Du kan velge «None» som sikkerhetsinnstilling når du setter opp en postkasse. Da sendes passordet og e-posten din ukryptert, så velg det bare for en server som krever det.</p>
+      </section>
+
+      <section id="children">
+        <h2>Hvem appen er for</h2>
+        <p>MamaCircle Mail er ment for voksne (18 år og eldre).</p>
+      </section>
+
+      <section id="changes">
+        <h2>Endringer i denne erklæringen</h2>
+        <p>Hvis vi gjør vesentlige endringer i denne erklæringen, oppdaterer vi datoen ovenfor.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Kontakt</h2>
+        <p>Spørsmål om denne erklæringen kan sendes til <a href="mailto:support@mamacircle.no">support@mamacircle.no</a>. MamaCircle Mail er laget av HAFMULA GROUP OMOSANYA (Hafmula Group), organisasjonsnummer 935143918, Norge.</p>
+      </section>
+    </main>
+</div>
+<footer class="site-footer"><div class="w"><nav class="footer-links" aria-label="Bunntekst"><a href="https://mamacircle.no/">mamacircle.no</a><a href="../">Personvernerklæring</a><a href="../terms/">Brukervilkår</a><a href="../community-guidelines/">Fellesskapsregler</a><a href="../safety-disclaimer/">Sikkerhetserklæring</a></nav>
+<p class="footer-legal">MamaCircle Mail er et produkt fra Hafmula Group. MamaCircle® er et registrert varemerke i Norge (reg.nr. 344751) som tilhører Hafmula Group.</p></div></footer>
+<script src="../../legal.js"></script>
+<script src="../../town.js"></script>
+<script src="../../sky.js"></script>
+</body>
+</html>
